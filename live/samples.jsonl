@@ -730,3 +730,7 @@
 {"subject": "ETH", "at": "2026-12-03T19:41:15.182384Z", "metrics": {"price_usd": 1572.15, "volume_24h_usd": 527072580.94, "liquidity_usd": 260215150.65, "safety_score": null}, "snapshot_id": null}
 {"subject": "SOL", "at": "2026-12-03T19:41:15.182384Z", "metrics": {"price_usd": 66.39, "volume_24h_usd": 287480789.40999997, "liquidity_usd": 52480052.67, "safety_score": null}, "snapshot_id": null}
 {"subject": "BONK", "at": "2026-12-03T19:41:15.182384Z", "metrics": {"price_usd": 2.009e-06, "volume_24h_usd": 838513.22, "liquidity_usd": 707733.56, "safety_score": null}, "snapshot_id": null}
+{"subject": "BTC", "at": "2026-12-04T08:42:16.570105Z", "metrics": {"price_usd": 51036.8, "volume_24h_usd": 486779288.57, "liquidity_usd": 214122930.64000002, "safety_score": null}, "snapshot_id": null}
+{"subject": "ETH", "at": "2026-12-04T08:42:16.570105Z", "metrics": {"price_usd": 1546.052, "volume_24h_usd": 593400648.73, "liquidity_usd": 258763842.01, "safety_score": null}, "snapshot_id": null}
+{"subject": "SOL", "at": "2026-12-04T08:42:16.570105Z", "metrics": {"price_usd": 66.82, "volume_24h_usd": 356480103.19, "liquidity_usd": 52588635.419999994, "safety_score": null}, "snapshot_id": null}
+{"subject": "BONK", "at": "2026-12-04T08:42:16.570105Z", "metrics": {"price_usd": 1.993e-06, "volume_24h_usd": 761166.08, "liquidity_usd": 703328.74, "safety_score": null}, "snapshot_id": null}
