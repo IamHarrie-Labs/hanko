@@ -1,32 +1,32 @@
 {
  "schema": "hanko.live-summary/1",
  "first_decision_at": "2026-10-24T06:37:22.866702Z",
- "last_decision_at": "2026-12-06T10:34:33.406441Z",
+ "last_decision_at": "2026-12-06T14:03:23.828129Z",
  "totals": {
-  "runs": 193,
-  "decisions": 772,
+  "runs": 194,
+  "decisions": 776,
   "verdicts": {
-   "enter": 186,
-   "pass": 317,
-   "abstain": 269
+   "enter": 187,
+   "pass": 318,
+   "abstain": 271
   },
   "model_read": 140,
-  "reviews": 724,
+  "reviews": 728,
   "results": {
-   "held": 405,
-   "falsified": 319
+   "held": 407,
+   "falsified": 321
   },
-  "anchored_runs": 192
+  "anchored_runs": 193
  },
  "changes": [
   {
    "token": "SOL",
-   "rank": 3,
-   "headline": "PASS to ABSTAIN",
+   "rank": 1,
+   "headline": "evidence quality 0.38 to 0.00; -1 independent voice",
    "action": "none",
-   "matters": "Still no position. Evidence quality 0.379 is below the floor of 0.4.",
+   "matters": "Still no position. No readings reference SOL.",
    "from": {
-    "verdict": "pass",
+    "verdict": "abstain",
     "size_pct": 0.0
    },
    "to": {
@@ -34,14 +34,31 @@
     "size_pct": 0.0
    },
    "why": [
-    "quality floor now blocked: evidence quality 0.379 is below the floor of 0.4"
+    "evidence present now blocked: no readings reference SOL"
    ],
-   "magnitude": 0.0623
+   "magnitude": 0.3788
+  },
+  {
+   "token": "BTC",
+   "rank": 1,
+   "headline": "size 2.15% to 2.19%; evidence quality 0.54 to 0.73; -1 independent voice",
+   "action": "hold",
+   "matters": "Holds at 2.19%. The size moved by less than a quarter point, so nothing to act on.",
+   "from": {
+    "verdict": "enter",
+    "size_pct": 2.15
+   },
+   "to": {
+    "verdict": "enter",
+    "size_pct": 2.19
+   },
+   "why": [],
+   "magnitude": 0.1931
   },
   {
    "token": "ETH",
-   "rank": 0,
-   "headline": "no change",
+   "rank": 1,
+   "headline": "evidence quality 0.50 to 0.61",
    "action": "none",
    "matters": "Still no position. Mean bullish conviction 0.33 is below 0.35.",
    "from": {
@@ -53,24 +70,7 @@
     "size_pct": 0.0
    },
    "why": [],
-   "magnitude": 0.0806
-  },
-  {
-   "token": "BTC",
-   "rank": 0,
-   "headline": "size 2.26% to 2.15%",
-   "action": "hold",
-   "matters": "Holds at 2.15%. The size moved by less than a quarter point, so nothing to act on.",
-   "from": {
-    "verdict": "enter",
-    "size_pct": 2.26
-   },
-   "to": {
-    "verdict": "enter",
-    "size_pct": 2.15
-   },
-   "why": [],
-   "magnitude": 0.0297
+   "magnitude": 0.1176
   },
   {
    "token": "BONK",
@@ -93,46 +93,45 @@
  "tokens": [
   {
    "token": "BTC",
-   "decision_id": "dec_bb098722feaf2a0bb94ede42",
-   "decided_at": "2026-12-06T10:34:33.406441Z",
-   "review_at": "2026-12-09T10:34:33.406441Z",
+   "decision_id": "dec_7194d23f3b32e1281c144430",
+   "decided_at": "2026-12-06T14:03:23.828129Z",
+   "review_at": "2026-12-09T14:03:23.828129Z",
    "verdict": "enter",
-   "size_pct": 2.15,
-   "confidence": 0.43,
-   "quality": 0.536,
-   "independent_voices": 7,
+   "size_pct": 2.19,
+   "confidence": 0.44,
+   "quality": 0.73,
+   "independent_voices": 6,
    "voices": [
     "Cointelegraph.com News",
     "Decrypt",
-    "EquationNews",
     "WatcherGuru",
     "chainestate.bsky.social",
     "cointelegraph",
     "cryptovka.com"
    ],
    "echoes": 0,
-   "readings": 30,
+   "readings": 28,
    "read_by": "word list",
    "because": {
     "rule": "conviction",
-    "detail": "mean bullish conviction 0.8"
+    "detail": "mean bullish conviction 0.6"
    },
    "wrong_if": [
-    "price_usd < 38,062 within 72h (thesis fails if price falls 15% from entry)",
-    "liquidity_usd < 140,317,161 within 72h (exit assumption fails if depth drops 30%)",
+    "price_usd < 39,017 within 72h (thesis fails if price falls 15% from entry)",
+    "liquidity_usd < 143,362,710 within 72h (exit assumption fails if depth drops 30%)",
     "independent_voices < 2 within 72h (entry rested on convergence that no longer holds)"
    ],
    "gaps": 3
   },
   {
    "token": "ETH",
-   "decision_id": "dec_ba32c0b3d5188ccabc33f895",
-   "decided_at": "2026-12-06T10:34:33.406441Z",
-   "review_at": "2026-12-09T10:34:33.406441Z",
+   "decision_id": "dec_a092c8a000e1fc88018fb094",
+   "decided_at": "2026-12-06T14:03:23.828129Z",
+   "review_at": "2026-12-09T14:03:23.828129Z",
    "verdict": "pass",
    "size_pct": 0.0,
-   "confidence": 0.16,
-   "quality": 0.496,
+   "confidence": 0.2,
+   "quality": 0.614,
    "independent_voices": 3,
    "voices": [
     "DegenerateNews",
@@ -140,7 +139,7 @@
     "cryptovka.com"
    ],
    "echoes": 0,
-   "readings": 7,
+   "readings": 3,
    "read_by": "word list",
    "because": {
     "rule": "conviction",
@@ -148,15 +147,15 @@
    },
    "wrong_if": [
     "independent_voices > 3 within 72h (verdict flips if another independent voice converges)",
-    "volume_24h_usd > 1,054,985,926 within 72h (verdict is worth revisiting if volume rises 50%)"
+    "volume_24h_usd > 513,609,379 within 72h (verdict is worth revisiting if volume rises 50%)"
    ],
    "gaps": 3
   },
   {
    "token": "BONK",
-   "decision_id": "dec_658e68237e49a24c838d203f",
-   "decided_at": "2026-12-06T10:34:33.406441Z",
-   "review_at": "2026-12-09T10:34:33.406441Z",
+   "decision_id": "dec_4eec42560463f3696af1d493",
+   "decided_at": "2026-12-06T14:03:23.828129Z",
+   "review_at": "2026-12-09T14:03:23.828129Z",
    "verdict": "abstain",
    "size_pct": 0.0,
    "confidence": 0.0,
@@ -172,38 +171,80 @@
    },
    "wrong_if": [
     "independent_voices > 1 within 72h (verdict flips if another independent voice converges)",
-    "volume_24h_usd > 710,011 within 72h (verdict is worth revisiting if volume rises 50%)"
+    "volume_24h_usd > 649,036 within 72h (verdict is worth revisiting if volume rises 50%)"
    ],
    "gaps": 3
   },
   {
    "token": "SOL",
-   "decision_id": "dec_43d3fbaebc2ebcf417a9293a",
-   "decided_at": "2026-12-06T10:34:33.406441Z",
-   "review_at": "2026-12-09T10:34:33.406441Z",
+   "decision_id": "dec_a6e2752c51198f7dc2c0a8fd",
+   "decided_at": "2026-12-06T14:03:23.828129Z",
+   "review_at": "2026-12-09T14:03:23.828129Z",
    "verdict": "abstain",
    "size_pct": 0.0,
    "confidence": 0.0,
-   "quality": 0.379,
-   "independent_voices": 1,
-   "voices": [
-    "DegenerateNews"
-   ],
+   "quality": 0.0,
+   "independent_voices": 0,
+   "voices": [],
    "echoes": 0,
-   "readings": 2,
+   "readings": 0,
    "read_by": "word list",
    "because": {
-    "rule": "quality floor",
-    "detail": "evidence quality 0.379 is below the floor of 0.4"
+    "rule": "evidence present",
+    "detail": "no readings reference SOL"
    },
    "wrong_if": [
     "independent_voices > 1 within 72h (verdict flips if another independent voice converges)",
-    "volume_24h_usd > 348,560,168 within 72h (verdict is worth revisiting if volume rises 50%)"
+    "volume_24h_usd > 287,899,789 within 72h (verdict is worth revisiting if volume rises 50%)"
    ],
    "gaps": 3
   }
  ],
  "reviews": [
+  {
+   "decision_id": "dec_118f06eb40415104b64744d4",
+   "token": "ETH",
+   "verdict": "abstain",
+   "result": "falsified",
+   "reviewed_at": "2026-12-06T14:03:23.828129Z",
+   "checks": [
+    "verdict flips if another independent voice converges: met",
+    "verdict is worth revisiting if volume rises 50%: not_met"
+   ]
+  },
+  {
+   "decision_id": "dec_1d07efce78dfd651eca8fd5f",
+   "token": "BTC",
+   "verdict": "pass",
+   "result": "falsified",
+   "reviewed_at": "2026-12-06T14:03:23.828129Z",
+   "checks": [
+    "verdict flips if another independent voice converges: met",
+    "verdict is worth revisiting if volume rises 50%: not_met"
+   ]
+  },
+  {
+   "decision_id": "dec_84c684e30d8c46c411752686",
+   "token": "SOL",
+   "verdict": "pass",
+   "result": "held",
+   "reviewed_at": "2026-12-06T14:03:23.828129Z",
+   "checks": [
+    "verdict flips if another independent voice converges: not_met",
+    "verdict is worth revisiting if volume rises 50%: not_met"
+   ]
+  },
+  {
+   "decision_id": "dec_d2c881a14af64e8d47c08733",
+   "token": "BONK",
+   "verdict": "abstain",
+   "result": "held",
+   "reviewed_at": "2026-12-06T14:03:23.828129Z",
+   "checks": [
+    "verdict flips if another independent voice converges: not_met",
+    "verdict is worth revisiting if volume rises 50%: not_met"
+   ]
+  },
   {
    "decision_id": "dec_64cdb60d6dc49e8670a3e736",
    "token": "BONK",
@@ -382,75 +423,30 @@
     "verdict flips if another independent voice converges: met",
     "verdict is worth revisiting if volume rises 50%: met"
    ]
-  },
-  {
-   "decision_id": "dec_7019762301e80806812d5c3d",
-   "token": "SOL",
-   "verdict": "pass",
-   "result": "falsified",
-   "reviewed_at": "2026-12-04T17:31:03.891326Z",
-   "checks": [
-    "verdict flips if another independent voice converges: not_met",
-    "verdict is worth revisiting if volume rises 50%: met"
-   ]
-  },
-  {
-   "decision_id": "dec_b9ecf57b4959febf41a043f3",
-   "token": "BTC",
-   "verdict": "enter",
-   "result": "falsified",
-   "reviewed_at": "2026-12-04T17:31:03.891326Z",
-   "checks": [
-    "thesis fails if price falls 15% from entry: met",
-    "exit assumption fails if depth drops 30%: not_met",
-    "entry rested on convergence that no longer holds: not_met"
-   ]
-  },
-  {
-   "decision_id": "dec_c613796d390a96997acbd002",
-   "token": "BONK",
-   "verdict": "abstain",
-   "result": "held",
-   "reviewed_at": "2026-12-04T17:31:03.891326Z",
-   "checks": [
-    "verdict flips if another independent voice converges: not_met",
-    "verdict is worth revisiting if volume rises 50%: not_met"
-   ]
-  },
-  {
-   "decision_id": "dec_ea4ed8062295cb153327c0f9",
-   "token": "ETH",
-   "verdict": "pass",
-   "result": "falsified",
-   "reviewed_at": "2026-12-04T17:31:03.891326Z",
-   "checks": [
-    "verdict flips if another independent voice converges: met",
-    "verdict is worth revisiting if volume rises 50%: met"
-   ]
   }
  ],
  "scorecard": {
-  "reviewed": 724,
-  "scored": 724,
+  "reviewed": 728,
+  "scored": 728,
   "inconclusive": 0,
-  "held": 405,
-  "falsified": 319,
-  "hit_rate": 0.559392,
+  "held": 407,
+  "falsified": 321,
+  "hit_rate": 0.559066,
   "brier": 0.312646,
   "brier_over": "enter decisions only",
   "forecasts": 173,
   "by_verdict": {
    "abstain": {
-    "held": 140,
-    "falsified": 114
+    "held": 141,
+    "falsified": 115
    },
    "enter": {
     "held": 141,
     "falsified": 32
    },
    "pass": {
-    "held": 124,
-    "falsified": 173
+    "held": 125,
+    "falsified": 174
    }
   },
   "calibration": [
@@ -503,11 +499,11 @@
   "authors": [
    {
     "key": "DegenerateNews",
-    "held": 140,
+    "held": 141,
     "falsified": 110,
     "inconclusive": 0,
-    "scored": 250,
-    "hit_rate": 0.56
+    "scored": 251,
+    "hit_rate": 0.561753
    },
    {
     "key": "chainestate.bsky.social",
@@ -536,10 +532,10 @@
    {
     "key": "cointelegraph",
     "held": 152,
-    "falsified": 92,
+    "falsified": 93,
     "inconclusive": 0,
-    "scored": 244,
-    "hit_rate": 0.622951
+    "scored": 245,
+    "hit_rate": 0.620408
    },
    {
     "key": "Cointelegraph.com News",
@@ -601,35 +597,35 @@
   "rules": [
    {
     "key": "evidence_present",
-    "held": 283,
-    "falsified": 235,
+    "held": 284,
+    "falsified": 236,
     "inconclusive": 0,
-    "scored": 518,
-    "hit_rate": 0.546332
+    "scored": 520,
+    "hit_rate": 0.546154
    },
    {
     "key": "quality_floor",
-    "held": 281,
-    "falsified": 228,
+    "held": 282,
+    "falsified": 229,
     "inconclusive": 0,
-    "scored": 509,
-    "hit_rate": 0.552063
+    "scored": 511,
+    "hit_rate": 0.551859
    },
    {
     "key": "symmetry",
-    "held": 267,
-    "falsified": 212,
+    "held": 268,
+    "falsified": 213,
     "inconclusive": 0,
-    "scored": 479,
-    "hit_rate": 0.557411
+    "scored": 481,
+    "hit_rate": 0.557173
    },
    {
     "key": "exit_liquidity",
-    "held": 405,
-    "falsified": 319,
+    "held": 407,
+    "falsified": 321,
     "inconclusive": 0,
-    "scored": 724,
-    "hit_rate": 0.559392
+    "scored": 728,
+    "hit_rate": 0.559066
    },
    {
     "key": "independent_voices",
@@ -642,14 +638,27 @@
    {
     "key": "conviction",
     "held": 147,
-    "falsified": 44,
+    "falsified": 45,
     "inconclusive": 0,
-    "scored": 191,
-    "hit_rate": 0.769634
+    "scored": 192,
+    "hit_rate": 0.765625
    }
   ]
  },
  "runs": [
+  {
+   "run_id": "run_ed4d7cf13d2e276e",
+   "as_of": "2026-12-06T14:03:23.828129Z",
+   "manifest_digest": "sha256:a3e4200260276a2e4a61966185ba30624a87591991a0f26ba293e7ee8e4339ac",
+   "verdicts": {
+    "enter": 1,
+    "pass": 1,
+    "abstain": 2
+   },
+   "ots": {
+    "state": "pending"
+   }
+  },
   {
    "run_id": "run_f9cf736b267875fc",
    "as_of": "2026-12-06T10:34:33.406441Z",
@@ -660,7 +669,8 @@
     "abstain": 2
    },
    "ots": {
-    "state": "pending"
+    "state": "confirmed",
+    "block": 979001
    }
   },
   {
@@ -1037,19 +1047,6 @@
    "ots": {
     "state": "confirmed",
     "block": 977863
-   }
-  },
-  {
-   "run_id": "run_915fe331908a97f4",
-   "as_of": "2026-11-27T19:09:44.706306Z",
-   "manifest_digest": "sha256:560a17ed13bb8bf1eaf7b91e9f2ffc7bb6a6db91e19d5ccf1653229b62ac40f1",
-   "verdicts": {
-    "abstain": 3,
-    "pass": 1
-   },
-   "ots": {
-    "state": "confirmed",
-    "block": 977841
    }
   }
  ]
