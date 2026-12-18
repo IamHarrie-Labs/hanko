@@ -1,0 +1,46 @@
+{
+  "run_id": "run_5951f5c5297e44ed",
+  "as_of": "2026-12-18T19:21:29.335600Z",
+  "watchlist_digest": "sha256:0ba6264e92bcceb002e57bcb4090da9d8c68cc8ddbc1dc3c80f177a855bf5e6c",
+  "policy_digest": "sha256:2ecd23937ae4b96296baac76fcfdcffbc3c96006739d14698842edc4cb300fa7",
+  "entries": [
+    {
+      "seq": 1,
+      "token": "BTC",
+      "verdict": "enter",
+      "decision_id": "dec_380aa964688f558fe8fb4bb5",
+      "commitment_digest": "sha256:380aa964688f558fe8fb4bb54a1b32e1c38e3cbf2f95d9c0ad201673b10beea5",
+      "skipped_duplicate": false,
+      "error": null
+    },
+    {
+      "seq": 2,
+      "token": "ETH",
+      "verdict": "abstain",
+      "decision_id": "dec_902b155c59bd3b56e03635b3",
+      "commitment_digest": "sha256:902b155c59bd3b56e03635b3ab88edd94ad6f1bb27cd80b238d4af1335464bdf",
+      "skipped_duplicate": false,
+      "error": null
+    },
+    {
+      "seq": 3,
+      "token": "SOL",
+      "verdict": "pass",
+      "decision_id": "dec_e44bef79f606bd7dc18aeb19",
+      "commitment_digest": "sha256:e44bef79f606bd7dc18aeb1956959d58f89d8bee2307110669a13a7ad8dbf016",
+      "skipped_duplicate": false,
+      "error": null
+    },
+    {
+      "seq": 4,
+      "token": "BONK",
+      "verdict": "abstain",
+      "decision_id": "dec_388157ce73b6f5b6de2af645",
+      "commitment_digest": "sha256:388157ce73b6f5b6de2af645ad53fba6555a3517ad33c2be015a5ce4d2a68e15",
+      "skipped_duplicate": false,
+      "error": null
+    }
+  ],
+  "manifest_digest": "sha256:f924f47b8e7246cadac3360683968b429543fed663cb7a2760b9114150f3d711",
+  "notes": {}
+}
